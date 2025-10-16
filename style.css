@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap');
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0%;
+    font-size: 20px;
+}
+
+h1 {
+    margin: 10px;
+}
+
+.container {
+    display: flex;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+}
+
+.image {
+    background-color: rgb(213, 255, 241);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    width: 50%;
+}
+
+img {
+    width: 500px;
+    border-radius: 30px;
+    margin: 50px;
+}
+
+button {
+    background-color: #1507d1;
+    padding: 10px;
+    width: 200px;
+    color: white;
+    border-radius: 10px;
+}
+
+.para {
+    color: grey;
+}
